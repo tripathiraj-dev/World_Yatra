@@ -1,0 +1,10 @@
+eclipse.preferences.version=1
+encoding//src/main/webapp/WEB-INF/views/admin/managebookings.jsp=UTF-8
+encoding//src/main/webapp/WEB-INF/views/common/admin_header.jsp=UTF-8
+encoding//src/main/webapp/WEB-INF/views/common/general_header.jsp=UTF-8
+encoding//src/main/webapp/WEB-INF/views/destination.jsp=UTF-8
+encoding//src/main/webapp/WEB-INF/views/holistic.jsp=UTF-8
+encoding//src/main/webapp/WEB-INF/views/user/feedback.jsp=UTF-8
+encoding//src/main/webapp/WEB-INF/views/user/submitcomplaint.jsp=UTF-8
+encoding//src/main/webapp/WEB-INF/views/user/viewblogs.jsp=UTF-8
+encoding//src/main/webapp/WEB-INF/views/user/welcome.jsp=UTF-8
